@@ -242,7 +242,7 @@ https://raw.githubusercontent.com/naveenland4/News_Channels/main/assets/info.m3u
 https://raw.githubusercontent.com/naveenland4/News_Channels/main/assets/info.m3u8
 
 #EXTINF:-1 group-title="Telugu" tvg-logo="https://i.imgur.com/pR6xpNp.png" tvg-id="", ETV Telangana
-https://raw.githubusercontent.com/naveenland4/News_Channels/main/assets/info.m3u8
+https://manifest.googlevideo.com/api/manifest/hls_variant/expire/1797318564/ei/RJMga7-hH67X-coPp8aF6A0/ip/135.232.224.102/id/TdeCnrUc7bo.5/source/yt_live_broadcast/requiressl/yes/xpc/EgVo2aDSNQ%3D%3D/hfr/1/playlist_duration/3600/manifest_duration/3600/demuxed/1/maudio/1/bui/AZIlyCgtFPD7nWZXZrIVZsgASNhIWL6oK7buNPDpFqGJrTo8PfUjEkQx8Gs5p1CGrUB_Jn_ilmXBYXct/spc/nfZ8ZhaNGjKWXJv4_t5fJBFoFCQWRw34lCO2kmn0qWE5bRaqF2sNQoWllZVX/vprv/1/go/1/rqh/5/reg/0/pacing/0/epbp/1/nvgoi/1/short_key/1/ncsapi/1/keepalive/yes/fexp/51565116%2C52338434/dover/13/itag/0/playlist_type/DVR/sparams/expire%2Cei%2Cip%2Cid%2Csource%2Crequiressl%2Cxpc%2Chfr%2Cplaylist_duration%2Cmanifest_duration%2Cdemuxed%2Cmaudio%2Cbui%2Cspc%2Cvprv%2Cgo%2Crqh%2Creg%2Citag%2Cplaylist_type/sig/AE0s2JYwRQIgD2lqahkIN7IInNwYMAKKuynDZ4bzwNyhEl59EaqzC7ICIQD84eV3pWv-jd2ztsCCmu1N93qypwOSehq2Z-Lp6JiJkw%3D%3D/file/index.m3u8
 
 #EXTINF:-1 group-title="Telugu" tvg-logo="https://i.imgur.com/oF59Iqw.png" tvg-id="", ETV Andhra Pradesh
 https://raw.githubusercontent.com/naveenland4/News_Channels/main/assets/info.m3u8
