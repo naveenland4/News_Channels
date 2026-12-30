@@ -140,7 +140,7 @@ https://raw.githubusercontent.com/naveenland4/News_Channels/main/assets/info.m3u
 https://raw.githubusercontent.com/naveenland4/News_Channels/main/assets/info.m3u8
 
 #EXTINF:-1 group-title="English" tvg-logo="https://i.imgur.com/eXepXQC.png" tvg-id="", Yahoo Finance
-https://manifest.googlevideo.com/api/manifest/hls_variant/expire/1798603235/ei/gy00a5fFGMD0vPEPtb-N2AE/ip/172.212.163.235/id/BvGHZybZZr8.1/source/yt_live_broadcast/requiressl/yes/xpc/EgVo2aDSNQ%3D%3D/hfr/1/playlist_duration/3600/manifest_duration/3600/demuxed/1/maudio/1/ss/1/bui/AZIlyChuCTUsn_X8Cfr5AbWgRMy3Gipdg4PCTr8uQvhow4lC5FbUl0O-R1R0zYlSb55htCWOYRobEUCO/spc/nfZ8ZlRY1bkjjvxgG8OzKSNMN_DgvpW59-eAwh_XWwBfMpSWrcdedgHt0IgI/vprv/1/go/1/rqh/5/reg/0/pacing/0/epbp/1/nvgoi/1/short_key/1/ncsapi/1/keepalive/yes/fexp/51565115%2C52338435/dover/13/itag/0/playlist_type/DVR/sparams/expire%2Cei%2Cip%2Cid%2Csource%2Crequiressl%2Cxpc%2Chfr%2Cplaylist_duration%2Cmanifest_duration%2Cdemuxed%2Cmaudio%2Css%2Cbui%2Cspc%2Cvprv%2Cgo%2Crqh%2Creg%2Citag%2Cplaylist_type/sig/AE0s2JYwRQIhAMTg4xlQXz7inEaq8rq2hj1tcFpNC1cwTiQD0rP1GDKSAiBprarVHSLE5j453D8Ox7UnPhnfu3A27HCXw6Lpwrt0Qw%3D%3D/file/index.m3u8
+https://raw.githubusercontent.com/naveenland4/News_Channels/main/assets/info.m3u8
 
 #EXTINF:-1 group-title="Hindi" tvg-logo="https://i.imgur.com/5J8K7qd.png" tvg-id="", DD NEWS 24X7
 https://raw.githubusercontent.com/naveenland4/News_Channels/main/assets/info.m3u8
